@@ -1,0 +1,61 @@
+:root {
+  /* Eight-point spacing. Borders and optical icon corrections are exempt. */
+  --sx-space-1: 8px;
+  --sx-space-2: 16px;
+  --sx-space-3: 24px;
+  --sx-space-4: 32px;
+  --sx-space-5: 40px;
+  --sx-space-6: 48px;
+  --sx-space-8: 64px;
+  --sx-space-10: 80px;
+  --sx-space-12: 96px;
+  --sx-space-16: 128px;
+  --sx-gutter: 40px;
+  --sx-section-space: 96px;
+  --sx-card-padding: 32px;
+  --sx-container: 1280px;
+
+  /* 60% neutral surfaces, 30% deep navy, 10% blue emphasis. */
+  --sx-white: #ffffff;
+  --sx-surface: #f5f7fb;
+  --sx-surface-blue: #edf3ff;
+  --sx-navy: #081727;
+  --sx-navy-raised: #102238;
+  --sx-text: #12243a;
+  --sx-muted: #52647a;
+  --sx-on-dark: #f5f8ff;
+  --sx-muted-on-dark: #bdcadb;
+  --sx-blue: #1673ff;
+  --sx-blue-hover: #0c5dd5;
+  --sx-blue-light: #87bcff;
+  --sx-border: #dce4ef;
+  --sx-border-dark: #ffffff26;
+  --sx-success: #15745b;
+  --sx-danger: #b9313e;
+
+  --sx-font-body: Inter, Arial, sans-serif;
+  --sx-font-heading: "Plus Jakarta Sans", Manrope, Inter, Arial, sans-serif;
+  --sx-type-caption: 12px;
+  --sx-type-label: 14px;
+  --sx-type-body: 16px;
+  --sx-type-lead: 20px;
+  --sx-type-h3: 24px;
+  --sx-type-h2: clamp(32px, 3.4vw, 48px);
+  --sx-type-h1: clamp(48px, 5.6vw, 80px);
+  --sx-type-display: clamp(56px, 7.2vw, 104px);
+  --sx-radius-sm: 8px;
+  --sx-radius: 16px;
+  --sx-radius-lg: 24px;
+  --sx-shadow: 0 16px 48px #1022380a;
+  --sx-duration: 240ms;
+  --sx-ease: cubic-bezier(.22, 1, .36, 1);
+}
+@media (max-width: 900px) {
+  :root { --sx-gutter: 32px; --sx-section-space: 80px; }
+}
+@media (max-width: 600px) {
+  :root { --sx-gutter: 24px; --sx-section-space: 64px; --sx-card-padding: 24px; }
+}
+@media (max-width: 360px) {
+  :root { --sx-gutter: 16px; }
+}

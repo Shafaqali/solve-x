@@ -1,0 +1,19 @@
+/* Apply the shared spacing and type tokens without replacing admin workflows. */
+body[data-page="admin"] { font-family: var(--sx-font-body); line-height: 1.5; }
+body[data-page="admin"] .main { padding: 0; }
+body[data-page="admin"] .content { padding: 32px; }
+body[data-page="admin"] :is(.card, .panel, .modal-body, .login-card) { padding: 32px; border-radius: 16px; }
+body[data-page="admin"] :is(.dashboard-grid, .form-grid, .stats-grid) { gap: 24px; }
+body[data-page="admin"] :is(h1, h2, h3) { font-family: var(--sx-font-heading); }
+body[data-page="admin"] h1 { font-size: 32px; line-height: 40px; letter-spacing: -.035em; }
+body[data-page="admin"] h2 { font-size: 24px; line-height: 32px; }
+body[data-page="admin"] .field { margin-bottom: 24px; }
+body[data-page="admin"] .field label { margin-bottom: 8px; font-size: 12px; line-height: 24px; }
+body[data-page="admin"] .field :is(input:not([type="checkbox"]):not([type="file"]), textarea, select) { padding: 16px; border-radius: 8px; font-size: 14px; line-height: 24px; }
+body[data-page="admin"] :is(.modal-head, .modal-foot) { padding: 24px 32px; gap: 16px; }
+body[data-page="admin"] :is(th, td) { padding: 16px; line-height: 24px; }
+@media (max-width: 700px) {
+  body[data-page="admin"] .content { padding: 16px; }
+  body[data-page="admin"] :is(.card, .panel, .modal-body, .login-card) { padding: 24px; }
+  body[data-page="admin"] :is(.modal-head, .modal-foot) { padding: 16px 24px; }
+}

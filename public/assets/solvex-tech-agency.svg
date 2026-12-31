@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" role="img" aria-labelledby="title desc">
+  <title id="title">SolveX — The Tech Agency</title>
+  <desc id="desc">SolveX wordmark with a blue X and The Tech Agency tagline.</desc>
+  <defs>
+    <linearGradient id="x-blue" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#131f9f"/>
+      <stop offset="1" stop-color="#087bff"/>
+    </linearGradient>
+  </defs>
+  <g fill="#081a58">
+    <text x="26" y="142" font-family="Arial, Helvetica, sans-serif" font-size="148" font-weight="700" letter-spacing="-10">Solve</text>
+  </g>
+  <g fill="url(#x-blue)">
+    <path d="M650 42h62l42 43-38 38-65-65z"/>
+    <path d="m776 100 111-74-92 101-29-27z"/>
+    <path d="m759 148 34-35 89 89h-61z"/>
+    <path d="m734 122 27 27-60 53h-64z"/>
+  </g>
+  <g fill="#081a58">
+    <rect x="0" y="198" width="170" height="4" rx="2"/>
+    <rect x="750" y="198" width="170" height="4" rx="2"/>
+    <text x="196" y="218" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="500" letter-spacing="13">The Tech Agency</text>
+  </g>
+</svg>
